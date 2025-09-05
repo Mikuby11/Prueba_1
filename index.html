@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8" />
+        <title>Fernanda Humeres (Mikuby)</title>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/2.0.4/p5.min.js" integrity="sha512-rOTpdy9fXlcLeLxPj5H4pof51FAx2lVK8Soexk8yTek9wrenwm56MKT2VddH8GCDd4a2js2i4GwezlUkbGdVQg==" crossorigin="anonymous" referrerpolicy="no-referrer"
+        ></script>
+        <link rel="stylesheet" type="text/css" href="style.css" />
+    </head>
+    <body id="cuerpo">
+        <main id="bloque">
+            <!--editar lo que sigue-->
+            <img class="avatar" src="avatar_prueba.jpg" alt="esta es una foto de 2do semestre">
+            <h1 class="titulo">¡Hola mundo aquí estoy otra vez!</h1>
+            <h2 class="subtitulo">Me llamo <a href="https://github.com/Mikuby11" target="_blank">Fernanda Humeres</a></h2>
+            <p>Soy una simple estudiante de pregrado de Diseño UC de 21 años, que le gusta ver anime, jugar jueguitos, leer y escribir y tambien mucho la musica, me emociona seguir aprendiendo de programacion en HTML, CSS y ahora tambien javascript luego de DTS. Tengo 9 gatitos y 3 perros, mis regalones son el Willy, el Tomi y la Simisimi. 
+            Por cierto puedes decirme Fefy o Mikuby, un gusto ✌🏻</p>
+            <!--no sigas editando desde acá-->
+            <p>Esta es mi primera prueba de <a href="https://github.com/profesorfaco/opr" target="_blank">Introducción al Desarrollo Web desde el Diseño</a>, un Optativo de Profundización de la <a href="https://diseno.uc.cl/" target="_blank">Escuela de Diseño UC</a>.</p>
+            <p>Aquí puedes echarle un vistazo a las páginas que preparé usando <code>HTML</code>, <code>CSS</code> y <code>p5.js</code>, una bibliteca de <code>JavaScript</code>:</p>
+            <nav>
+                <a href="index.html" class="active">Portada</a> 
+                <a href="page-1.html">Primera interior</a> 
+                <a href="page-2.html">Segunda interior</a>
+            </nav>
+            <p>En la portada puedes ver un <code>circle</code>, con un radio definido al azar en cada iteración del <code>draw()</code>, que va marcando una huella del movimiento del mouse</p>
+        </main>
+
+        <script>
+        var canvas;
+
+        function setup() {
+          canvas = createCanvas(windowWidth, windowHeight);
+          canvas.parent("cuerpo");
+          canvas.position(0,0);
+          canvas.style('z-index','-1');
+        }
+
+        function draw() {
+            d= random(10,60); //rango de portes, del 10-100 10-50 igual se ve atractivo y menos epileptico
+            stroke(144, 10, 171); //stroke(102, 155, 188); le da grosor y color a la funcion se ve bon
+            fill(255,d); //(blanco o negro,nivel de transparencia)
+            ellipse(mouseX,mouseY,d,d)
+          
+        }
+
+        function windowResized() {
+          resizeCanvas(windowWidth, windowHeight);
+        }
+        </script>
+    </body>
+</html>
